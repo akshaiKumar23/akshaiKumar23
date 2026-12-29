@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Akshai Kumar. Software Engineer, Python and AWS backends." width="100%">
+  <img src="assets/header-light.svg" alt="A. Akshai Kumar. Software Engineer, Python and AWS backends." width="100%">
 </picture>
 
 <p>
