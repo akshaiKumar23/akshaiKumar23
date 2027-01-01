@@ -1,11 +1,9 @@
 <p><img src="assets/neural-header.svg" alt="A. Akshai Kumar. Software Engineer, Python and AWS backends." width="100%"></p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/akshaikumar23"><b>LinkedIn</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:akshaik610@gmail.com"><b>Email</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://marketplace.visualstudio.com/items?itemName=akshaikumar23.gitwise"><b>VS Code Marketplace</b></a>
+  <a href="https://linkedin.com/in/akshaikumar23"><img src="https://img.shields.io/badge/LinkedIn-0B7FA0?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:akshaik610@gmail.com"><img src="https://img.shields.io/badge/Email-C2185F?style=for-the-badge" alt="Email"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=akshaikumar23.gitwise"><img src="https://img.shields.io/badge/VS_Code_Marketplace-4B3FB0?style=for-the-badge" alt="VS Code Marketplace"></a>
 </p>
 
 I build backend systems at **Q3 Technologies**, mostly in Python on AWS: serverless microservices, event-driven services, and the CI/CD pipelines that ship them. The problems I like most are the ones that only show up under load, when a service that worked fine starts to slow down.
